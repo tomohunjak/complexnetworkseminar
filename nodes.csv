@@ -1,0 +1,152 @@
+Id,Label,Type
+SG_01,Supplier Group 1,supplier
+SG_02,Supplier Group 2,supplier
+SG_03,Supplier Group 3,supplier
+SG_04,Supplier Group 4,supplier
+SG_05,Supplier Group 5,supplier
+SG_06,Supplier Group 6,supplier
+SG_07,Supplier Group 7,supplier
+SG_08,Supplier Group 8,supplier
+SG_09,Supplier Group 9,supplier
+SG_10,Supplier Group 10,supplier
+SG_11,Supplier Group 11,supplier
+SG_12,Supplier Group 12,supplier
+SG_13,Supplier Group 13,supplier
+SG_14,Supplier Group 14,supplier
+SG_15,Supplier Group 15,supplier
+SG_16,Supplier Group 16,supplier
+SG_17,Supplier Group 17,supplier
+SG_18,Supplier Group 18,supplier
+SG_19,Supplier Group 19,supplier
+SG_20,Supplier Group 20,supplier
+SG_21,Supplier Group 21,supplier
+SG_22,Supplier Group 22,supplier
+SG_23,Supplier Group 23,supplier
+SG_24,Supplier Group 24,supplier
+SG_25,Supplier Group 25,supplier
+SG_26,Supplier Group 26,supplier
+SG_27,Supplier Group 27,supplier
+SG_28,Supplier Group 28,supplier
+SG_29,Supplier Group 29,supplier
+SG_30,Supplier Group 30,supplier
+SG_31,Supplier Group 31,supplier
+SG_32,Supplier Group 32,supplier
+SG_33,Supplier Group 33,supplier
+SG_34,Supplier Group 34,supplier
+SG_35,Supplier Group 35,supplier
+SG_36,Supplier Group 36,supplier
+SG_37,Supplier Group 37,supplier
+SG_38,Supplier Group 38,supplier
+SG_39,Supplier Group 39,supplier
+MG_01,Material Group 1,material
+MG_02,Material Group 2,material
+MG_03,Material Group 3,material
+MG_04,Material Group 4,material
+MG_05,Material Group 5,material
+MG_06,Material Group 6,material
+MG_07,Material Group 7,material
+MG_08,Material Group 8,material
+MG_09,Material Group 9,material
+MG_10,Material Group 10,material
+MG_11,Material Group 11,material
+MG_12,Material Group 12,material
+MG_13,Material Group 13,material
+MG_14,Material Group 14,material
+MG_15,Material Group 15,material
+MG_16,Material Group 16,material
+MG_17,Material Group 17,material
+MG_18,Material Group 18,material
+MG_19,Material Group 19,material
+MG_20,Material Group 20,material
+MG_21,Material Group 21,material
+MG_22,Material Group 22,material
+MG_23,Material Group 23,material
+MG_24,Material Group 24,material
+MG_25,Material Group 25,material
+MG_26,Material Group 26,material
+F_01,Factory A,factory
+F_02,Factory B,factory
+F_03,Factory C,factory
+P_01,Product 111,product
+P_02,Product 112,product
+P_03,Product 121,product
+P_04,Product 131,product
+P_05,Product 141,product
+P_06,Product 142,product
+P_07,Product 211,product
+P_08,Product 212,product
+P_09,Product 221,product
+P_10,Product 222,product
+P_11,Product 223,product
+P_12,Product 311,product
+P_13,Product 321,product
+P_14,Product 322,product
+P_15,Product 331,product
+P_16,Product 332,product
+P_17,Product 333,product
+P_18,Product 341,product
+P_19,Product 411,product
+P_20,Product 412,product
+P_21,Product 421,product
+P_22,Product 422,product
+P_23,Product 423,product
+P_24,Product 431,product
+P_25,Product 432,product
+P_26,Product 441,product
+P_27,Product 442,product
+P_28,Product 451,product
+P_29,Product 461,product
+P_30,Product 511,product
+P_31,Product 512,product
+P_32,Product 521,product
+P_33,Product 522,product
+P_34,Product 531,product
+P_35,Product 532,product
+P_36,Product 541,product
+P_37,Product 611,product
+P_38,Product 612,product
+P_39,Product 613,product
+P_40,Product 621,product
+P_41,Product 622,product
+P_42,Product 623,product
+P_43,Product 631,product
+P_44,Product 632,product
+P_45,Product 641,product
+P_46,Product 642,product
+P_47,Product 651,product
+P_48,Product 652,product
+P_49,Product 661,product
+P_50,Product 711,product
+P_51,Product 712,product
+P_52,Product 721,product
+P_53,Product 722,product
+P_54,Product 723,product
+P_55,Product 811,product
+P_56,Product 812,product
+P_57,Product 821,product
+P_58,Product 822,product
+P_59,Product 831,product
+P_60,Product 832,product
+P_61,Product 833,product
+P_62,Product 841,product
+P_63,Product 842,product
+P_64,Product 851,product
+P_65,Product 852,product
+P_66,Product 853,product
+P_67,Product 861,product
+P_68,Product 862,product
+P_69,Product 911,product
+P_70,Product 912,product
+P_71,Product 913,product
+P_72,Product 914,product
+P_73,Product 921,product
+P_74,Product 931,product
+P_75,Product 932,product
+P_76,Product 933,product
+DC_01,Distribution Centre 1,dc
+DC_02,Distribution Centre 2,dc
+DC_03,Distribution Centre 3,dc
+DC_04,Distribution Centre 4,dc
+DC_05,Distribution Centre 5,dc
+DC_06,Distribution Centre 6,dc
+DC_07,Distribution Centre 7,dc
